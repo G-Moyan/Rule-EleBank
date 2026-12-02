@@ -1,0 +1,16 @@
+# NAME: EleBank (大象银行 / 原天星银行 Airstar Bank)
+# DESCRIPTION: 香港持牌数字银行大象银行 (EleBank) 分流规则集
+# UPDATED: 2026-12-02
+
+# > 大象银行主域名及香港区域域名 (自动覆盖 api.platform / webtcpbank / webtcpbroker / cdn.wm / foss 等全部多级子域名)
+DOMAIN-SUFFIX,elebank.com
+DOMAIN-SUFFIX,elebank.com.hk
+DOMAIN-SUFFIX,elebank.hk
+
+# > 原天星银行遗留与并行生产域名 (企业保安编码器及部分底层证书仍在续期使用)
+DOMAIN-SUFFIX,airstarbank.com
+DOMAIN-SUFFIX,airstarbank.com.hk
+DOMAIN-SUFFIX,airstarbank.hk
+
+# > 帮助中心引用的富途同源前端遥测上报域名 (仅精确匹配此单域名，不影响整个 moomoo.com)
+DOMAIN,dedog-report.moomoo.com
